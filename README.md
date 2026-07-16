@@ -70,20 +70,3 @@ POST /employee
 4. Run the project using **Run As → Run on Server**.
 5. Open Postman and test the API.
 
-### Base URL
-
-text
-http://localhost:8080/YourProjectName/employee
-
-# Testing Using Postman
-
-### POST Request
-
-text
-POST http://localhost:8080/YourProjectName/employee
-
-### GET Request
-
-text
-GET http://localhost:8080/YourProjectName/employee
-
